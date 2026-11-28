@@ -30,7 +30,7 @@ describe('English home page', () => {
     const value = (i: number): string => text(doc.querySelectorAll('.stat .n')[i])
     expect(value(0)).toBe(String(new Date().getUTCFullYear() - 2000))
     expect(value(1)).toBe('11')
-    expect(value(2)).toBe('04')
+    expect(value(2)).toBe('05')
     expect(stats.map((s) => s.replace(/^\d+\s*/, ''))).toEqual(['Years shipping', 'Talks given', 'OSS projects'])
   })
 

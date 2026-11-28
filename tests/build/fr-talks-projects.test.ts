@@ -8,7 +8,7 @@ const TALKS = [
   'from-zero-to-production-faster-than-your-average-meeting-with-pillars',
   'hacking-adhd-strategies-for-the-modern-developer',
 ]
-const PROJECTS = ['pillars', 'mason', 'riskmatrix', 'funktionalio']
+const PROJECTS = ['claude-plugins', 'pillars', 'mason', 'riskmatrix', 'funktionalio']
 const IRON = 'armored-type-safety-with-iron'
 const ADHD_FR_TITLE = 'Hacker le TDAH : Stratégies pour le développeur moderne'
 const FEARLESS = 'fearless-coding-scala-3-and-iron'

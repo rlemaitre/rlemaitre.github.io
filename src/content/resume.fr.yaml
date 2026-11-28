@@ -116,7 +116,7 @@
       end: 2001
   projects:
     - name: claude-plugins
-      url: https://github.com/rlemaitre/claude-plugins
+      url: https://rlemaitre.com/fr/projects/claude-plugins/
       role: creator
       summary: "Plugins Claude Code : revue avant PR, suivi de PR, règles tirées des revues."
     - name: Pillars
