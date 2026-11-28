@@ -30,6 +30,9 @@ describe('resume print pages, the source of the PDFs', () => {
         [...web.querySelectorAll('.jobs .when')].slice(0, 2).map(text),
       )
       expect(doc.querySelectorAll('.project a')).toHaveLength(5)
+      expect(doc.querySelector('.project a')?.getAttribute('href')).toBe(
+        `https://rlemaitre.com/${path.replace(/resume\/print\/$/, '')}projects/claude-plugins/`,
+      )
     })
 
     it(`${path} lists the talks in the web order, each linked to its page on the site`, () => {

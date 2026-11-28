@@ -46,9 +46,7 @@ describe('French resume page', () => {
   })
 
   it('links claude-plugins to its French project page', () => {
-    expect(fr.querySelector('.projects .project a')?.getAttribute('href')).toBe(
-      'https://rlemaitre.com/fr/projects/claude-plugins/',
-    )
+    expect(fr.querySelector('.projects .project a')?.getAttribute('href')).toBe('/fr/projects/claude-plugins/')
   })
 
   it('opens with the target job title and explains internal names in French', () => {
