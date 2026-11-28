@@ -104,7 +104,8 @@ const resumeSchema = z.object({
   projects: z.array(
     z.object({
       name: z.string(),
-      url: z.url(),
+      /** A full URL, or a path on this site such as /projects/pillars/. */
+      url: z.union([z.url(), z.string().startsWith('/')]),
       role: z.enum(['creator', 'contributor']),
       summary: z.string(),
     }),

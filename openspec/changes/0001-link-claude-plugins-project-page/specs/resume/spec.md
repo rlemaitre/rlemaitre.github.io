@@ -6,12 +6,22 @@ The claude-plugins entry of the resume SHALL link to its project page on the sit
 
 #### Scenario: English resume
 
-- **WHEN** a reader opens the claude-plugins link on `/resume/` or in the English PDF
+- **WHEN** a reader opens the claude-plugins link on `/resume/`
+- **THEN** it leads to `/projects/claude-plugins/`, relative to the site
+
+#### Scenario: English PDF
+
+- **WHEN** a reader opens the claude-plugins link in the English PDF
 - **THEN** it leads to `https://rlemaitre.com/projects/claude-plugins/`
 
 #### Scenario: French resume
 
-- **WHEN** a reader opens the claude-plugins link on `/fr/resume/` or in the French PDF
+- **WHEN** a reader opens the claude-plugins link on `/fr/resume/`
+- **THEN** it leads to `/fr/projects/claude-plugins/`, relative to the site
+
+#### Scenario: French PDF
+
+- **WHEN** a reader opens the claude-plugins link in the French PDF
 - **THEN** it leads to `https://rlemaitre.com/fr/projects/claude-plugins/`
 
 #### Scenario: Project page

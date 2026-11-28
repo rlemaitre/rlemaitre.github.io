@@ -481,7 +481,7 @@ const num = (key: (typeof sections)[number]) => String(sections.indexOf(key) + 1
                 <span class="mono when">{t(lang, p.role)}</span>
                 <div>
                   <span class="title">
-                    <a href={p.url}>{p.name}</a>
+                    <a href={new URL(p.url, SITE.url).href}>{p.name}</a>
                   </span>
                   <span class="summary">{p.summary}</span>
                 </div>

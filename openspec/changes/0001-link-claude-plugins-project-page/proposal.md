@@ -8,11 +8,14 @@ no GitHub Pages site.
 ## What Changes
 
 - Add a claude-plugins project page, in English and French, listed first like on the resume.
-- Point the claude-plugins resume entry to that page: `https://rlemaitre.com/projects/claude-plugins/` in English,
-  `https://rlemaitre.com/fr/projects/claude-plugins/` in French. The page links to the repo.
+- Point the claude-plugins resume entry to that page: `/projects/claude-plugins/` in English,
+  `/fr/projects/claude-plugins/` in French. The web resume keeps these site paths; the print pages turn them into
+  full `https://rlemaitre.com/...` URLs, since a PDF has no site to be relative to. The page links to the repo.
 - Reprint the resume PDFs.
 
 ## Impact
 
 - `src/content/projects/claude-plugins.md`, `src/content/projects/fr/claude-plugins.md`
 - `src/content/resume.yaml`, `src/content/resume.fr.yaml`, the PDFs in `public/`
+- `src/content.config.ts`: a resume project `url` may be a site path
+- `src/components/ResumePrint.astro`: makes project links absolute
