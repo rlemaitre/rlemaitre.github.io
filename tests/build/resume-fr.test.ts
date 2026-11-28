@@ -45,6 +45,12 @@ describe('French resume page', () => {
     expect(text(fr.querySelector('.projects .role'))).toBe('Créateur')
   })
 
+  it('links claude-plugins to its French project page', () => {
+    expect(fr.querySelector('.projects .project a')?.getAttribute('href')).toBe(
+      'https://rlemaitre.com/fr/projects/claude-plugins/',
+    )
+  })
+
   it('opens with the target job title and explains internal names in French', () => {
     expect(text(fr.querySelector('.intro .mono'))).toBe('/// Principal/Staff Engineer')
     const nabla = text(fr.querySelector('.jobs > .job'))

@@ -5,9 +5,10 @@ import { describe, expect, it } from 'vitest'
 const load = (path: string): Document => parseHTML(readFileSync(`dist/${path}/index.html`, 'utf8')).document
 
 describe('projects', () => {
-  it('lists four projects in order', () => {
+  it('lists five projects in order', () => {
     const rows = [...load('projects').querySelectorAll('.rows a.row')]
     expect(rows.map((a) => a.getAttribute('href'))).toEqual([
+      '/projects/claude-plugins/',
       '/projects/pillars/',
       '/projects/mason/',
       '/projects/riskmatrix/',
@@ -30,7 +31,7 @@ describe('projects', () => {
   })
 
   it('builds every project page', () => {
-    for (const slug of ['pillars', 'mason', 'riskmatrix', 'funktionalio']) {
+    for (const slug of ['claude-plugins', 'pillars', 'mason', 'riskmatrix', 'funktionalio']) {
       expect(existsSync(`dist/projects/${slug}/index.html`)).toBe(true)
     }
   })

@@ -163,7 +163,7 @@ describe('resume page', () => {
       'Risk Matrix',
       'Iron',
     ])
-    expect(projects[0].querySelector('a')?.getAttribute('href')).toBe('https://github.com/rlemaitre/claude-plugins')
+    expect(projects[0].querySelector('a')?.getAttribute('href')).toBe('https://rlemaitre.com/projects/claude-plugins/')
     expect(text(projects[0].querySelector('.role'))).toBe('Creator')
     expect(text(projects[4].querySelector('.role'))).toBe('Contributor')
   })
